@@ -239,7 +239,7 @@ jobs:
       # upload below ships the .sbom.json, and the release job's
       # tools/ci/publish-release.sh stays the single publisher (issue #489).
       - name: Generate SBOM for the package
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           file: ${{ steps.pkg.outputs.file }}
           format: spdx-json
@@ -249,7 +249,7 @@ jobs:
           upload-release-assets: false
 
       - name: Generate SBOM for the security package
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           file: ${{ steps.pkg.outputs.sec_file }}
           format: spdx-json
